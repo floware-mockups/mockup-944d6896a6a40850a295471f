@@ -1,0 +1,280 @@
+{
+  "title": "Registro presenze del laboratorio didattico",
+  "description": "Consultazione delle presenze, degli orari e delle attività svolte nel laboratorio didattico.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Presenze",
+      "description": "Entrate, uscite e attività registrate nelle sessioni di laboratorio.",
+      "metrics": [
+        {
+          "label": "Sessioni registrate",
+          "value": "8"
+        },
+        {
+          "label": "Presenti",
+          "value": "6"
+        },
+        {
+          "label": "Uscite anticipate",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Lumo",
+          "09:02",
+          "10:28",
+          "Esperimenti con ombre e luce"
+        ],
+        [
+          "12/05/2026",
+          "Vela",
+          "09:05",
+          "10:30",
+          "Esperimenti con ombre e luce"
+        ],
+        [
+          "12/05/2026",
+          "Nubi",
+          "09:08",
+          "10:30",
+          "Esperimenti con ombre e luce"
+        ],
+        [
+          "13/05/2026",
+          "Rillo",
+          "14:01",
+          "15:25",
+          "Costruzione di piccoli ponti"
+        ],
+        [
+          "13/05/2026",
+          "Timo",
+          "14:04",
+          "15:30",
+          "Costruzione di piccoli ponti"
+        ],
+        [
+          "14/05/2026",
+          "Lumo",
+          "09:00",
+          "10:30",
+          "Osservazione di semi"
+        ],
+        [
+          "14/05/2026",
+          "Vela",
+          "09:06",
+          "10:10",
+          "Osservazione di semi"
+        ],
+        [
+          "15/05/2026",
+          "Nubi",
+          "14:03",
+          "15:28",
+          "Colori ottenuti da pigmenti"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività"
+      ]
+    },
+    {
+      "id": "sessioni",
+      "title": "Sessioni del laboratorio",
+      "description": "Elenco delle sessioni svolte e delle attività proposte dal laboratorio.",
+      "metrics": [
+        {
+          "label": "Sessioni",
+          "value": "8"
+        },
+        {
+          "label": "Attività differenti",
+          "value": "4"
+        },
+        {
+          "label": "Sessioni mattutine",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Orario",
+        "Attività",
+        "Gruppo",
+        "Responsabile"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "09:00–10:30",
+          "Esperimenti con ombre e luce",
+          "Gruppo Smeraldo",
+          "Vela"
+        ],
+        [
+          "12/05/2026",
+          "10:45–12:15",
+          "Esperimenti con ombre e luce",
+          "Gruppo Corallo",
+          "Lumo"
+        ],
+        [
+          "13/05/2026",
+          "14:00–15:30",
+          "Costruzione di piccoli ponti",
+          "Gruppo Smeraldo",
+          "Nubi"
+        ],
+        [
+          "13/05/2026",
+          "15:45–17:15",
+          "Costruzione di piccoli ponti",
+          "Gruppo Corallo",
+          "Timo"
+        ],
+        [
+          "14/05/2026",
+          "09:00–10:30",
+          "Osservazione di semi",
+          "Gruppo Smeraldo",
+          "Vela"
+        ],
+        [
+          "14/05/2026",
+          "10:45–12:15",
+          "Osservazione di semi",
+          "Gruppo Corallo",
+          "Lumo"
+        ],
+        [
+          "15/05/2026",
+          "14:00–15:30",
+          "Colori ottenuti da pigmenti",
+          "Gruppo Smeraldo",
+          "Nubi"
+        ],
+        [
+          "15/05/2026",
+          "15:45–17:15",
+          "Colori ottenuti da pigmenti",
+          "Gruppo Corallo",
+          "Timo"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Orario",
+        "Attività",
+        "Gruppo",
+        "Responsabile"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività svolte",
+      "description": "Riepilogo delle attività didattiche con partecipazione e materiali utilizzati.",
+      "metrics": [
+        {
+          "label": "Attività registrate",
+          "value": "8"
+        },
+        {
+          "label": "Partecipanti coinvolti",
+          "value": "6"
+        },
+        {
+          "label": "Materiali riutilizzabili",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Partecipante",
+        "Materiali",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Esperimenti con ombre e luce",
+          "Lumo",
+          "Torcia, sagome",
+          "Osservazioni annotate"
+        ],
+        [
+          "12/05/2026",
+          "Esperimenti con ombre e luce",
+          "Vela",
+          "Torcia, sagome",
+          "Confronto delle forme"
+        ],
+        [
+          "12/05/2026",
+          "Esperimenti con ombre e luce",
+          "Nubi",
+          "Torcia, sagome",
+          "Prove completate"
+        ],
+        [
+          "13/05/2026",
+          "Costruzione di piccoli ponti",
+          "Rillo",
+          "Bastoncini, cordino",
+          "Struttura stabile"
+        ],
+        [
+          "13/05/2026",
+          "Costruzione di piccoli ponti",
+          "Timo",
+          "Bastoncini, cordino",
+          "Prova di carico svolta"
+        ],
+        [
+          "14/05/2026",
+          "Osservazione di semi",
+          "Lumo",
+          "Semi, vaschette",
+          "Differenze annotate"
+        ],
+        [
+          "14/05/2026",
+          "Osservazione di semi",
+          "Vela",
+          "Semi, vaschette",
+          "Campioni sistemati"
+        ],
+        [
+          "15/05/2026",
+          "Colori ottenuti da pigmenti",
+          "Nubi",
+          "Pigmenti, carta",
+          "Tavola cromatica completata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Partecipante",
+        "Materiali",
+        "Esito"
+      ]
+    }
+  ]
+}
